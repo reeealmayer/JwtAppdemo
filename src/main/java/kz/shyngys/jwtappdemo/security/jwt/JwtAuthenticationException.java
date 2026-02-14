@@ -1,0 +1,14 @@
+package kz.shyngys.jwtappdemo.security.jwt;
+
+import org.jspecify.annotations.Nullable;
+import org.springframework.security.core.AuthenticationException;
+
+public class JwtAuthenticationException extends AuthenticationException {
+    public JwtAuthenticationException(@Nullable String msg, Throwable cause) {
+        super(msg, cause);
+    }
+
+    public JwtAuthenticationException(@Nullable String msg) {
+        super(msg);
+    }
+}
